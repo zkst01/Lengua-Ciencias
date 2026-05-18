@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>La PC — Feria de Ciencias</title>
+<link rel="stylesheet" href="presentacion.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,700;1,300&display=swap" rel="stylesheet">
+
+</head>
+<body>
+<div class="deck">
+
+<!-- ════ S1 PORTADA ══════════════════════════════════════════════ -->
+<div class="slide active" id="s1">
+  <div class="glow" style="width:clamp(300px,55vw,600px);height:clamp(300px,55vw,600px);background:var(--cyan);top:-30%;right:-10%;opacity:.13"></div>
+  <div class="glow" style="width:clamp(200px,35vw,380px);height:clamp(200px,35vw,380px);background:var(--purple);bottom:-10%;left:-5%;opacity:.14"></div>
+  <div class="label item" style="--i:0">Feria de Ciencias</div>
+  <div class="hero item" style="--i:1">LA<br><span>COMPUTADORA</span></div>
+  <p class="hero-sub item" style="--i:2">
+    Una máquina que <strong>procesa información</strong> y cambió el mundo.<br>
+    Historia · Componentes · Sistema · Datos curiosos
+  </p>
+  <div class="tag-row item" style="--i:3">
+    <span class="pill">HARDWARE</span><span class="pill">SOFTWARE</span><span class="pill">INFORMÁTICA</span>
+  </div>
+</div>
+
+<!-- ════ S2 ¿QUÉ ES? ════════════════════════════════════════════ -->
+<div class="slide" id="s2">
+  <div class="glow" style="width:clamp(250px,45vw,500px);height:clamp(250px,45vw,500px);background:var(--cyan);top:-20%;right:-8%;opacity:.1"></div>
+  <div class="label item" style="--i:0">Introducción</div>
+  <div class="def-title item" style="--i:1">Una máquina que <span>procesa</span> información</div>
+  <div class="line item" style="--i:2"></div>
+  <div class="def-box item" style="--i:3;border-color:var(--cyan)">
+    <div class="vbar" style="background:var(--cyan)"></div>
+    <p>Una <strong>computadora personal (PC)</strong> es una máquina electrónica capaz de recibir, procesar, almacenar y mostrar información. Está formada por <strong>hardware</strong> (piezas físicas) y <strong>software</strong> (programas). Ambas partes trabajan juntas para ejecutar cualquier tarea.</p>
+  </div>
+  <div class="cycle item" style="--i:4">
+    <div class="step" style="border-color:var(--cyan);color:var(--cyan)">ENTRADA</div>
+    <div class="arrow-sep">→</div>
+    <div class="step" style="border-color:var(--purple);color:var(--purple)">PROCESO</div>
+    <div class="arrow-sep">→</div>
+    <div class="step" style="border-color:var(--green);color:var(--green)">ALMACENAR</div>
+    <div class="arrow-sep">→</div>
+    <div class="step" style="border-color:var(--amber);color:var(--amber)">SALIDA</div>
+  </div>
+  <div class="hw-row">
+    <div class="block item" style="--i:5;border-color:var(--cyan)">
+      <div class="vbar" style="background:var(--cyan)"></div>
+      <div class="block-icon">🔩</div>
+      <div class="block-title" style="color:var(--cyan)">Hardware</div>
+      <div class="block-body">Todo lo que podés tocar: procesador, memoria, disco duro, monitor, teclado, mouse…</div>
+    </div>
+    <div class="block item" style="--i:6;border-color:var(--purple)">
+      <div class="vbar" style="background:var(--purple)"></div>
+      <div class="block-icon">💿</div>
+      <div class="block-title" style="color:var(--purple)">Software</div>
+      <div class="block-body">Los programas e instrucciones: sistema operativo, aplicaciones, juegos, navegadores…</div>
+    </div>
+  </div>
+</div>
+
+<!-- ════ S3 COMPONENTES A ════════════════════════════════════════ -->
+<div class="slide" id="s3">
+  <div class="label item" style="--i:0">01 — Componentes</div>
+  <div class="big item" style="--i:1">Las piezas principales</div>
+  <div class="line item" style="--i:2"></div>
+  <div class="comp-grid" style="grid-template-columns:1fr 1fr;margin-top:clamp(6px,1.2vh,10px)">
+    <div class="comp-card item" style="--i:3;border-color:var(--cyan)">
+      <div class="vbar" style="background:var(--cyan)"></div>
+      <div class="comp-emoji">🧠</div>
+      <div>
+        <div class="comp-name" style="color:var(--cyan)">CPU — Procesador</div>
+        <div class="comp-role" style="color:var(--cyan);opacity:.7">El cerebro de la PC</div>
+        <div class="comp-desc">Ejecuta todas las instrucciones. Su velocidad se mide en GHz y puede tener múltiples núcleos para hacer varias cosas a la vez.</div>
+      </div>
+    </div>
+    <div class="comp-card item" style="--i:4;border-color:var(--purple)">
+      <div class="vbar" style="background:var(--purple)"></div>
+      <div class="comp-emoji">📋</div>
+      <div>
+        <div class="comp-name" style="color:var(--purple)">RAM — Memoria</div>
+        <div class="comp-role" style="color:var(--purple);opacity:.7">Memoria de trabajo temporal</div>
+        <div class="comp-desc">Guarda los datos que el procesador usa en ese momento. Más RAM = más programas abiertos a la vez. Se borra al apagar.</div>
+      </div>
+    </div>
+    <div class="comp-card item" style="--i:5;border-color:var(--green)">
+      <div class="vbar" style="background:var(--green)"></div>
+      <div class="comp-emoji">🖥️</div>
+      <div>
+        <div class="comp-name" style="color:var(--green)">Tarjeta Madre</div>
+        <div class="comp-role" style="color:var(--green);opacity:.7">El tablero de conexiones</div>
+        <div class="comp-desc">Conecta y comunica todos los componentes. Contiene el BIOS, que arranca la PC cada vez que se enciende.</div>
+      </div>
+    </div>
+    <div class="comp-card item" style="--i:6;border-color:var(--amber)">
+      <div class="vbar" style="background:var(--amber)"></div>
+      <div class="comp-emoji">💾</div>
+      <div>
+        <div class="comp-name" style="color:var(--amber)">Disco Duro / SSD</div>
+        <div class="comp-role" style="color:var(--amber);opacity:.7">Almacenamiento permanente</div>
+        <div class="comp-desc">Guarda el sistema operativo, programas y archivos. El SSD es mucho más rápido que el HDD mecánico tradicional.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ════ S4 COMPONENTES B ════════════════════════════════════════ -->
+<div class="slide" id="s4">
+  <div class="label item" style="--i:0">01 — Componentes (cont.)</div>
+  <div class="big item" style="--i:1">Más componentes clave</div>
+  <div class="line item" style="--i:2"></div>
+  <div class="comp-grid" style="grid-template-columns:1fr 1fr;margin-top:clamp(6px,1.2vh,10px)">
+    <div class="comp-card item" style="--i:3;border-color:var(--red)">
+      <div class="vbar" style="background:var(--red)"></div>
+      <div class="comp-emoji">🎮</div>
+      <div>
+        <div class="comp-name" style="color:var(--red)">GPU — Tarjeta de Video</div>
+        <div class="comp-role" style="color:var(--red);opacity:.7">Motor gráfico</div>
+        <div class="comp-desc">Procesa imágenes y gráficos 3D. Tiene su propia memoria (VRAM). Esencial para videojuegos y diseño gráfico.</div>
+      </div>
+    </div>
+    <div class="comp-card item" style="--i:4;border-color:var(--green)">
+      <div class="vbar" style="background:var(--green)"></div>
+      <div class="comp-emoji">⚡</div>
+      <div>
+        <div class="comp-name" style="color:var(--green)">Fuente de Poder (PSU)</div>
+        <div class="comp-role" style="color:var(--green);opacity:.7">El corazón eléctrico</div>
+        <div class="comp-desc">Convierte la corriente eléctrica en voltajes adecuados para cada pieza. Se mide en watts. Sin ella, nada funciona.</div>
+      </div>
+    </div>
+    <div class="comp-card item" style="--i:5;border-color:var(--cyan)">
+      <div class="vbar" style="background:var(--cyan)"></div>
+      <div class="comp-emoji">❄️</div>
+      <div>
+        <div class="comp-name" style="color:var(--cyan)">Sistema de Enfriamiento</div>
+        <div class="comp-role" style="color:var(--cyan);opacity:.7">Control de temperatura</div>
+        <div class="comp-desc">Ventiladores, disipadores y pasta térmica evitan el sobrecalentamiento. Sin él, la PC se apaga para protegerse.</div>
+      </div>
+    </div>
+    <div class="comp-card item" style="--i:6;border-color:var(--purple)">
+      <div class="vbar" style="background:var(--purple)"></div>
+      <div class="comp-emoji">🖱️</div>
+      <div>
+        <div class="comp-name" style="color:var(--purple)">Periféricos y Red</div>
+        <div class="comp-role" style="color:var(--purple);opacity:.7">Entrada, salida y conexión</div>
+        <div class="comp-desc">Entrada: teclado, mouse. Salida: monitor, bocinas. Tarjeta de red: Wi-Fi o cable Ethernet para conectarse a internet.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ════ S5 HISTORIA ORÍGENES ════════════════════════════════════ -->
+<div class="slide" id="s5">
+  <div class="label item" style="--i:0">02 — Historia</div>
+  <div class="big item" style="--i:1">Los orígenes</div>
+  <div class="line item" style="--i:2"></div>
+  <div class="tl-grid">
+    <div class="tl-card item" style="--i:3;border-color:var(--cyan)">
+      <div class="hbar" style="background:var(--cyan)"></div>
+      <div class="tl-year" style="color:var(--cyan)">1822</div>
+      <div class="tl-who">Charles Babbage</div>
+      <div class="tl-role" style="color:var(--cyan);opacity:.7">Padre de la computadora</div>
+      <div class="tl-what">Diseña la primera calculadora mecánica para eliminar errores en cálculos matemáticos.</div>
+    </div>
+    <div class="tl-card item" style="--i:4;border-color:var(--purple)">
+      <div class="hbar" style="background:var(--purple)"></div>
+      <div class="tl-year" style="color:var(--purple)">1843</div>
+      <div class="tl-who">Ada Lovelace</div>
+      <div class="tl-role" style="color:var(--purple);opacity:.7">Primera programadora</div>
+      <div class="tl-what">Escribe el primer algoritmo para ejecutarse en una máquina. Vislumbró el potencial de las computadoras.</div>
+    </div>
+    <div class="tl-card item" style="--i:5;border-color:var(--green)">
+      <div class="hbar" style="background:var(--green)"></div>
+      <div class="tl-year" style="color:var(--green)">1936</div>
+      <div class="tl-who">Alan Turing</div>
+      <div class="tl-role" style="color:var(--green);opacity:.7">Base de la informática</div>
+      <div class="tl-what">Define matemáticamente qué significa que una máquina "compute". Descifra el código Enigma en la WWII.</div>
+    </div>
+    <div class="tl-card item" style="--i:6;border-color:var(--amber)">
+      <div class="hbar" style="background:var(--amber)"></div>
+      <div class="tl-year" style="color:var(--amber)">1945</div>
+      <div class="tl-who">ENIAC</div>
+      <div class="tl-role" style="color:var(--amber);opacity:.7">Primera PC electrónica</div>
+      <div class="tl-what">27 toneladas, 167 m², 17.000 tubos de vacío. Hacía en segundos lo que a un humano le tomaba semanas.</div>
+    </div>
+  </div>
+</div>
+
+<!-- ════ S6 MINIATURIZACIÓN ════════════════════════════════════════ -->
+<div class="slide" id="s6">
+  <div class="label item" style="--i:0">02 — Historia</div>
+  <div class="big item" style="--i:1">La miniaturización (1947–1977)</div>
+  <div class="line item" style="--i:2"></div>
+  <div class="mini-list">
+    <div class="mini-row item" style="--i:3;border-color:var(--cyan)">
+      <div class="vbar" style="background:var(--cyan)"></div>
+      <div class="mini-year" style="color:var(--cyan)">1947</div>
+      <div class="mini-dot" style="background:var(--cyan)"></div>
+      <div class="mini-text"><div class="mini-title">El Transistor</div><div class="mini-sub">Reemplazó los tubos de vacío: más pequeño, barato y confiable. Sus inventores ganaron el Nobel de Física en 1956.</div></div>
+    </div>
+    <div class="mini-row item" style="--i:4;border-color:var(--purple)">
+      <div class="vbar" style="background:var(--purple)"></div>
+      <div class="mini-year" style="color:var(--purple)">1957</div>
+      <div class="mini-dot" style="background:var(--purple)"></div>
+      <div class="mini-text"><div class="mini-title">FORTRAN y COBOL</div><div class="mini-sub">Primeros lenguajes de programación. Permiten dar instrucciones a las máquinas de forma comprensible para los humanos.</div></div>
+    </div>
+    <div class="mini-row item" style="--i:5;border-color:var(--green)">
+      <div class="vbar" style="background:var(--green)"></div>
+      <div class="mini-year" style="color:var(--green)">1958</div>
+      <div class="mini-dot" style="background:var(--green)"></div>
+      <div class="mini-text"><div class="mini-title">El Chip (Circuito Integrado)</div><div class="mini-sub">Miles de transistores en una placa de silicio del tamaño de una uña. Inicio de la miniaturización real.</div></div>
+    </div>
+    <div class="mini-row item" style="--i:6;border-color:var(--amber)">
+      <div class="vbar" style="background:var(--amber)"></div>
+      <div class="mini-year" style="color:var(--amber)">1969</div>
+      <div class="mini-dot" style="background:var(--amber)"></div>
+      <div class="mini-text"><div class="mini-title">Apollo 11 — La Luna</div><div class="mini-sub">La computadora de guía tenía solo 4 KB de RAM, pero fue suficiente para llevar al hombre a la Luna.</div></div>
+    </div>
+    <div class="mini-row item" style="--i:7;border-color:var(--red)">
+      <div class="vbar" style="background:var(--red)"></div>
+      <div class="mini-year" style="color:var(--red)">1971</div>
+      <div class="mini-dot" style="background:var(--red)"></div>
+      <div class="mini-text"><div class="mini-title">Intel 4004 — Microprocesador</div><div class="mini-sub">Toda la CPU en un chip del tamaño de un sello postal. Cambió la informática para siempre.</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ════ S7 PC AL MUNDO ════════════════════════════════════════════ -->
+<div class="slide" id="s7">
+  <div class="label item" style="--i:0">02 — Historia</div>
+  <div class="big item" style="--i:1">La PC llega al mundo (1975–hoy)</div>
+  <div class="line item" style="--i:2"></div>
+  <div class="world-grid">
+    <div class="world-card item" style="--i:3;border-color:var(--cyan)">
+      <div class="hbar-b" style="background:var(--cyan)"></div>
+      <div class="world-yr">1975–77</div>
+      <div class="world-title" style="color:var(--cyan)">Microsoft + Apple</div>
+      <div class="world-desc">Gates funda Microsoft. Jobs y Wozniak crean la Apple I en un garaje. La Apple II es el primer éxito comercial.</div>
+    </div>
+    <div class="world-card item" style="--i:4;border-color:var(--purple)">
+      <div class="hbar-b" style="background:var(--purple)"></div>
+      <div class="world-yr">1981</div>
+      <div class="world-title" style="color:var(--purple)">IBM PC</div>
+      <div class="world-desc">IBM publica sus especificaciones → nacen los "clones" compatibles → los precios bajan masivamente.</div>
+    </div>
+    <div class="world-card item" style="--i:5;border-color:var(--green)">
+      <div class="hbar-b" style="background:var(--green)"></div>
+      <div class="world-yr">1984–85</div>
+      <div class="world-title" style="color:var(--green)">Macintosh + Windows</div>
+      <div class="world-desc">Ventanas, íconos y ratón. La PC deja de ser solo para expertos y llega a cualquier persona.</div>
+    </div>
+    <div class="world-card item" style="--i:6;border-color:var(--amber)">
+      <div class="hbar-b" style="background:var(--amber)"></div>
+      <div class="world-yr">1991</div>
+      <div class="world-title" style="color:var(--amber)">World Wide Web</div>
+      <div class="world-desc">Tim Berners-Lee crea la Web. Con Mosaic y Netscape, millones se conectan a internet desde sus hogares.</div>
+    </div>
+    <div class="world-card wide item" style="--i:7;border-color:var(--red)">
+      <div class="hbar-b" style="background:var(--red)"></div>
+      <div class="world-yr">2007 — Hoy</div>
+      <div class="world-title" style="color:var(--red)">Era móvil e Inteligencia Artificial</div>
+      <div class="world-desc">El iPhone (2007) convierte el teléfono en una PC de bolsillo. La nube, la IA y los asistentes virtuales transforman la computación para siempre.</div>
+    </div>
+  </div>
+</div>
+
+<!-- ════ S8 SISTEMA ═══════════════════════════════════════════════ -->
+<div class="slide" id="s8">
+  <div class="label item" style="--i:0">03 — Sistema</div>
+  <div class="big item" style="--i:1">Cómo funciona por dentro</div>
+  <div class="line item" style="--i:2"></div>
+  <div class="sys-layout">
+    <div class="sys-left">
+      <div class="sys-def item" style="--i:3">
+        <div class="vbar" style="background:var(--cyan)"></div>
+        <div class="sub-label" style="color:var(--cyan)">Sistema Operativo (SO)</div>
+        <p>El programa principal que administra el hardware y permite que todo lo demás funcione. Sin él, la computadora no puede hacer nada útil.</p>
+        <div class="os-examples">
+          <span class="os-chip">Windows</span><span class="os-chip">macOS</span><span class="os-chip">Linux</span>
+        </div>
+      </div>
+      <div class="sys-boot item" style="--i:4">
+        <div class="sub-label" style="color:var(--purple)">Proceso de arranque (Boot)</div>
+        <div class="boot-item"><span class="boot-n">1</span><span class="boot-t">Se activa el BIOS o UEFI en la tarjeta madre</span></div>
+        <div class="boot-item"><span class="boot-n">2</span><span class="boot-t">Prueba todos los componentes (POST)</span></div>
+        <div class="boot-item"><span class="boot-n">3</span><span class="boot-t">Carga el sistema operativo en la RAM</span></div>
+        <div class="boot-item"><span class="boot-n">4</span><span class="boot-t">¡La PC queda lista para usar!</span></div>
+      </div>
+    </div>
+    <div class="layers item" style="--i:5">
+      <div class="sub-label" style="color:var(--green)">Capas del sistema — de arriba a abajo</div>
+      <div class="layer" style="border-color:var(--cyan);background:rgba(0,229,255,.05)"><span class="l-name" style="color:var(--cyan)">Aplicaciones</span><span class="l-desc">Juegos, navegadores, editores…</span></div>
+      <div class="layer" style="border-color:var(--purple);background:rgba(168,85,247,.05)"><span class="l-name" style="color:var(--purple)">Sistema Operativo</span><span class="l-desc">Administra todo</span></div>
+      <div class="layer" style="border-color:var(--green);background:rgba(34,211,163,.05)"><span class="l-name" style="color:var(--green)">Controladores</span><span class="l-desc">SO ↔ hardware</span></div>
+      <div class="layer" style="border-color:var(--amber);background:rgba(255,196,67,.05)"><span class="l-name" style="color:var(--amber)">Hardware</span><span class="l-desc">CPU, RAM, disco…</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- ════ S9 DATOS CURIOSOS ════════════════════════════════════════ -->
+<div class="slide" id="s9">
+  <div class="label item" style="--i:0">04 — ¿Sabías que…?</div>
+  <div class="big item" style="--i:1">Datos curiosos</div>
+  <div class="line item" style="--i:2"></div>
+  <div class="facts-grid">
+    <div class="fact item" style="--i:3;border-color:var(--cyan)">
+      <div class="hbar" style="background:var(--cyan)"></div>
+      <div class="fact-n" style="color:var(--cyan)">01</div>
+      <div class="fact-title">El primer "bug"</div>
+      <div class="fact-body">En 1947, Grace Hopper encontró una polilla real dentro de una computadora que causaba fallos. Desde ahí los errores de código se llaman <em>bugs</em> (bichos).</div>
+    </div>
+    <div class="fact item" style="--i:4;border-color:var(--purple)">
+      <div class="hbar" style="background:var(--purple)"></div>
+      <div class="fact-n" style="color:var(--purple)">02</div>
+      <div class="fact-title">Apple I — $666</div>
+      <div class="fact-body">La primera Apple se vendió por $666.66 en 1976 ensamblada en un garaje. Hoy, una unidad en buen estado vale más de $400.000 en subasta.</div>
+    </div>
+    <div class="fact item" style="--i:5;border-color:var(--green)">
+      <div class="hbar" style="background:var(--green)"></div>
+      <div class="fact-n" style="color:var(--green)">03</div>
+      <div class="fact-title">Luna con 4 KB</div>
+      <div class="fact-body">El Apollo 11 llegó a la Luna con solo 4 KB de RAM. Tu celular tiene más de un millón de veces esa cantidad de memoria.</div>
+    </div>
+    <div class="fact item" style="--i:6;border-color:var(--amber)">
+      <div class="hbar" style="background:var(--amber)"></div>
+      <div class="fact-n" style="color:var(--amber)">04</div>
+      <div class="fact-title">El primer virus</div>
+      <div class="fact-body">"Creeper" (1971) no hacía daño: solo mostraba "¡Atrápame si puedes!" El primer antivirus, creado para eliminarlo, se llamó "Reaper".</div>
+    </div>
+    <div class="fact item" style="--i:7;border-color:var(--red)">
+      <div class="hbar" style="background:var(--red)"></div>
+      <div class="fact-n" style="color:var(--red)">05</div>
+      <div class="fact-title">3.000 millones/seg</div>
+      <div class="fact-body">Un procesador moderno ejecuta más de 3.000 millones de operaciones por segundo. Un humano tardaría unos 100 años en hacer lo mismo.</div>
+    </div>
+    <div class="fact item" style="--i:8;border-color:var(--cyan)">
+      <div class="hbar" style="background:var(--cyan)"></div>
+      <div class="fact-n" style="color:var(--cyan)">06</div>
+      <div class="fact-title">Computadoras humanas</div>
+      <div class="fact-body">Antes de las máquinas, las "computadoras" eran personas —mayormente mujeres— contratadas para hacer cálculos matemáticos a mano en laboratorios.</div>
+    </div>
+  </div>
+</div>
+
+<!-- ════ S10 CONCLUSIÓN ════════════════════════════════════════════ -->
+<div class="slide" id="s10">
+  <div class="glow" style="width:clamp(280px,50vw,580px);height:clamp(280px,50vw,580px);background:var(--cyan);top:-25%;left:50%;transform:translateX(-50%);opacity:.11"></div>
+  <div class="glow" style="width:clamp(180px,30vw,340px);height:clamp(180px,30vw,340px);background:var(--purple);bottom:-10%;right:0;opacity:.14"></div>
+  <div class="label item" style="--i:0">Conclusión</div>
+  <div class="big-close item" style="--i:1">De los<br><span>engranajes</span><br>a la IA</div>
+  <div class="close-bar item" style="--i:2"></div>
+  <div class="close-body item" style="--i:3">
+    En menos de 200 años pasamos de calcular con engranajes mecánicos a tener <strong>inteligencia artificial</strong> en el bolsillo. La computadora no es solo una máquina: es la herramienta que define nuestra era.
+  </div>
+  <div class="close-tags item" style="--i:4">
+    <span class="pill">Hardware</span><span class="pill">Software</span><span class="pill">Historia</span><span class="pill">Tecnología</span><span class="pill">IA</span>
+  </div>
+</div>
+
+</div><!-- /deck -->
+
+<!-- AUTOPLAY BUTTON -->
+<button id="autoBtn" title="Presentación automática">▶</button>
+
+<!-- MODAL -->
+<div id="modal">
+  <div id="modal-box">
+    <div id="modal-title">⏱ Presentación automática</div>
+    <div id="modal-sub">Elegí cuántos segundos por diapositiva</div>
+    <div id="presets">
+      <button class="preset" data-s="3">3 seg</button>
+      <button class="preset" data-s="5">5 seg</button>
+      <button class="preset" data-s="8">8 seg</button>
+      <button class="preset" data-s="10">10 seg</button>
+      <button class="preset" data-s="15">15 seg</button>
+      <button class="preset" data-s="20">20 seg</button>
+    </div>
+    <div id="custom-row">
+      <span>O escribí un valor:</span>
+      <input id="customSec" type="number" min="1" max="120" value="5" placeholder="seg">
+      <span>segundos</span>
+    </div>
+    <div id="modal-btns">
+      <button id="modal-cancel">Cancelar</button>
+      <button id="modal-start">▶ Iniciar</button>
+    </div>
+  </div>
+</div>
+
+<!-- PROGRESS BAR -->
+<div id="progbar"><div id="progfill"></div></div>
+
+<nav class="nav">
+  <button id="prev">&#8592;</button>
+  <div class="dots" id="dots"></div>
+  <button id="next">&#8594;</button>
+  <span class="ctr" id="ctr">1/10</span>
+</nav>
+
+<script src="script.js"></script>
+
+</body>
+</html>
